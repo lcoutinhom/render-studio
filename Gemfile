@@ -7,7 +7,7 @@ gem "propshaft"
 gem "bootsnap", require: false
 gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
-gem "inertia_rails", "~> 3.0"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails", "~> 3.0"
 gem "solid_queue", "~> 1.3"
 gem "solid_cache", "~> 1.0"
