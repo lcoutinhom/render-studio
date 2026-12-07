@@ -14,7 +14,7 @@ gem "solid_cache", "~> 1.0"
 gem "solid_cable", "~> 3.0"
 gem "dotenv-rails", groups: [ :development, :test ]
 gem "bcrypt", "~> 3.1"
-gem "rubyzip", "~> 3.0", require: "zip"
+gem "rubyzip", "~> 3.7", require: "zip"
 group :development, :test do
   gem "rubocop-rails-omakase", require: false
   gem "brakeman", require: false
